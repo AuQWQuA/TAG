@@ -1,0 +1,19 @@
+# Core dependencies
+tree-sitter==0.25.2
+tree-sitter-python==0.25.0
+tree-sitter-java==0.23.5
+
+# Regex and automata analysis
+greenery==4.2.2
+
+# Data processing
+datasets==4.5.0
+transformers==5.1.0
+tokenizers==0.22.2
+
+# Utilities
+tqdm==4.67.1
+pandas==3.0.0
+
+# Development
+pytest==9.0.2

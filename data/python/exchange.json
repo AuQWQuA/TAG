@@ -1,0 +1,1298 @@
+{
+  "global_changes": [
+    {
+      "from_symbol": [
+        "STRING",
+        "global"
+      ],
+      "to_symbol": [
+        "STRING",
+        "<global>"
+      ],
+      "description": "",
+      "sequence_id": 0
+    },
+    {
+      "from_symbol": [
+        "STRING",
+        "def"
+      ],
+      "to_symbol": [
+        "STRING",
+        "<def>"
+      ],
+      "description": "",
+      "sequence_id": 1
+    },
+    {
+      "from_symbol": [
+        "STRING",
+        "or"
+      ],
+      "to_symbol": [
+        "STRING",
+        "<or>"
+      ],
+      "description": "",
+      "sequence_id": 2
+    },
+    {
+      "from_symbol": [
+        "STRING",
+        "not"
+      ],
+      "to_symbol": [
+        "STRING",
+        "<not>"
+      ],
+      "description": "",
+      "sequence_id": 3
+    },
+    {
+      "from_symbol": [
+        "STRING",
+        "with"
+      ],
+      "to_symbol": [
+        "STRING",
+        "<with>"
+      ],
+      "description": "",
+      "sequence_id": 4
+    },
+    {
+      "from_symbol": [
+        "STRING",
+        "as"
+      ],
+      "to_symbol": [
+        "STRING",
+        "<as>"
+      ],
+      "description": "",
+      "sequence_id": 5
+    },
+    {
+      "from_symbol": [
+        "STRING",
+        "__future__"
+      ],
+      "to_symbol": [
+        "STRING",
+        "<__future__>"
+      ],
+      "description": "",
+      "sequence_id": 6
+    },
+    {
+      "from_symbol": [
+        "STRING",
+        "import"
+      ],
+      "to_symbol": [
+        "STRING",
+        "<import>"
+      ],
+      "description": "",
+      "sequence_id": 7
+    },
+    {
+      "from_symbol": [
+        "STRING",
+        "del"
+      ],
+      "to_symbol": [
+        "STRING",
+        "<del>"
+      ],
+      "description": "",
+      "sequence_id": 8
+    },
+    {
+      "from_symbol": [
+        "STRING",
+        "raise"
+      ],
+      "to_symbol": [
+        "STRING",
+        "<raise>"
+      ],
+      "description": "",
+      "sequence_id": 9
+    },
+    {
+      "from_symbol": [
+        "STRING",
+        "_"
+      ],
+      "to_symbol": [
+        "STRING",
+        "<_>"
+      ],
+      "description": "",
+      "sequence_id": 10
+    },
+    {
+      "from_symbol": [
+        "STRING",
+        "in"
+      ],
+      "to_symbol": [
+        "STRING",
+        "<in>"
+      ],
+      "description": "",
+      "sequence_id": 11
+    },
+    {
+      "from_symbol": [
+        "STRING",
+        "while"
+      ],
+      "to_symbol": [
+        "STRING",
+        "<while>"
+      ],
+      "description": "",
+      "sequence_id": 12
+    },
+    {
+      "from_symbol": [
+        "STRING",
+        "nonlocal"
+      ],
+      "to_symbol": [
+        "STRING",
+        "<nonlocal>"
+      ],
+      "description": "",
+      "sequence_id": 13
+    },
+    {
+      "from_symbol": [
+        "STRING",
+        "case"
+      ],
+      "to_symbol": [
+        "STRING",
+        "<case>"
+      ],
+      "description": "",
+      "sequence_id": 14
+    },
+    {
+      "from_symbol": [
+        "STRING",
+        "return"
+      ],
+      "to_symbol": [
+        "STRING",
+        "<return>"
+      ],
+      "description": "",
+      "sequence_id": 15
+    },
+    {
+      "from_symbol": [
+        "STRING",
+        "print"
+      ],
+      "to_symbol": [
+        "STRING",
+        "<print>"
+      ],
+      "description": "",
+      "sequence_id": 16
+    },
+    {
+      "from_symbol": [
+        "STRING",
+        "yield"
+      ],
+      "to_symbol": [
+        "STRING",
+        "<yield>"
+      ],
+      "description": "",
+      "sequence_id": 17
+    },
+    {
+      "from_symbol": [
+        "STRING",
+        "exec"
+      ],
+      "to_symbol": [
+        "STRING",
+        "<exec>"
+      ],
+      "description": "",
+      "sequence_id": 18
+    },
+    {
+      "from_symbol": [
+        "STRING",
+        "for"
+      ],
+      "to_symbol": [
+        "STRING",
+        "<for>"
+      ],
+      "description": "",
+      "sequence_id": 19
+    },
+    {
+      "from_symbol": [
+        "STRING",
+        "await"
+      ],
+      "to_symbol": [
+        "STRING",
+        "<await>"
+      ],
+      "description": "",
+      "sequence_id": 20
+    },
+    {
+      "from_symbol": [
+        "STRING",
+        "match"
+      ],
+      "to_symbol": [
+        "STRING",
+        "<match>"
+      ],
+      "description": "",
+      "sequence_id": 21
+    },
+    {
+      "from_symbol": [
+        "STRING",
+        "and"
+      ],
+      "to_symbol": [
+        "STRING",
+        "<and>"
+      ],
+      "description": "",
+      "sequence_id": 22
+    },
+    {
+      "from_symbol": [
+        "STRING",
+        "assert"
+      ],
+      "to_symbol": [
+        "STRING",
+        "<assert>"
+      ],
+      "description": "",
+      "sequence_id": 23
+    },
+    {
+      "from_symbol": [
+        "STRING",
+        "else"
+      ],
+      "to_symbol": [
+        "STRING",
+        "<else>"
+      ],
+      "description": "",
+      "sequence_id": 24
+    },
+    {
+      "from_symbol": [
+        "STRING",
+        "from"
+      ],
+      "to_symbol": [
+        "STRING",
+        "<from>"
+      ],
+      "description": "",
+      "sequence_id": 25
+    },
+    {
+      "from_symbol": [
+        "STRING",
+        "if"
+      ],
+      "to_symbol": [
+        "STRING",
+        "<if>"
+      ],
+      "description": "",
+      "sequence_id": 26
+    },
+    {
+      "from_symbol": [
+        "STRING",
+        "async"
+      ],
+      "to_symbol": [
+        "STRING",
+        "<async>"
+      ],
+      "description": "",
+      "sequence_id": 27
+    },
+    {
+      "from_symbol": [
+        "STRING",
+        "is"
+      ],
+      "to_symbol": [
+        "STRING",
+        "<is>"
+      ],
+      "description": "",
+      "sequence_id": 28
+    },
+    {
+      "from_symbol": [
+        "STRING",
+        "type"
+      ],
+      "to_symbol": [
+        "STRING",
+        "<type>"
+      ],
+      "description": "",
+      "sequence_id": 29
+    },
+    {
+      "from_symbol": [
+        "STRING",
+        "class"
+      ],
+      "to_symbol": [
+        "STRING",
+        "<class>"
+      ],
+      "description": "",
+      "sequence_id": 30
+    },
+    {
+      "from_symbol": [
+        "STRING",
+        "except"
+      ],
+      "to_symbol": [
+        "STRING",
+        "<except>"
+      ],
+      "description": "",
+      "sequence_id": 31
+    },
+    {
+      "from_symbol": [
+        "STRING",
+        "lambda"
+      ],
+      "to_symbol": [
+        "STRING",
+        "<lambda>"
+      ],
+      "description": "",
+      "sequence_id": 32
+    },
+    {
+      "from_symbol": [
+        "STRING",
+        "elif"
+      ],
+      "to_symbol": [
+        "STRING",
+        "<elif>"
+      ],
+      "description": "",
+      "sequence_id": 33
+    },
+    {
+      "from_symbol": [
+        "STRING",
+        ","
+      ],
+      "to_symbol": [
+        "STRING",
+        " "
+      ],
+      "description": "",
+      "sequence_id": 34
+    },
+    {
+      "from_symbol": [
+        "SYMBOL",
+        "_is_not"
+      ],
+      "to_symbol": [
+        "STRING",
+        "<is not>"
+      ],
+      "description": "",
+      "sequence_id": 35
+    },
+    {
+      "from_symbol": [
+        "SYMBOL",
+        "_not_in"
+      ],
+      "to_symbol": [
+        "STRING",
+        "<not in>"
+      ],
+      "description": "",
+      "sequence_id": 36
+    }
+  ],
+  "rule_changes": [],
+  "specific_changes_by_rule": {
+    "case_clause": [
+      {
+        "path": [
+          [
+            "SEQ",
+            0
+          ]
+        ],
+        "operation": "replace",
+        "from_symbol": [
+          "STRING",
+          "case"
+        ],
+        "to_symbol": [
+          "STRING",
+          "<case>"
+        ],
+        "description": "",
+        "sequence_id": 0
+      },
+      {
+        "path": [
+          [
+            "SEQ",
+            1
+          ],
+          [
+            "SEQ",
+            1
+          ],
+          [
+            "REPEAT",
+            0
+          ],
+          [
+            "SEQ",
+            0
+          ]
+        ],
+        "operation": "replace",
+        "from_symbol": [
+          "STRING",
+          ","
+        ],
+        "to_symbol": [
+          "STRING",
+          " "
+        ],
+        "description": "",
+        "sequence_id": 0
+      },
+      {
+        "path": [
+          [
+            "SEQ",
+            2
+          ],
+          [
+            "CHOICE",
+            0
+          ]
+        ],
+        "operation": "replace",
+        "from_symbol": [
+          "STRING",
+          ","
+        ],
+        "to_symbol": [
+          "STRING",
+          " "
+        ],
+        "description": "",
+        "sequence_id": 0
+      },
+      {
+        "path": [
+          [
+            "SEQ",
+            4
+          ]
+        ],
+        "operation": "delete",
+        "from_symbol": [
+          "STRING",
+          ":"
+        ],
+        "to_symbol": null,
+        "description": "",
+        "sequence_id": 0
+      }
+    ],
+    "class_definition": [
+      {
+        "path": [
+          [
+            "SEQ",
+            0
+          ]
+        ],
+        "operation": "replace",
+        "from_symbol": [
+          "STRING",
+          "class"
+        ],
+        "to_symbol": [
+          "STRING",
+          "<class>"
+        ],
+        "description": "",
+        "sequence_id": 0
+      },
+      {
+        "path": [
+          [
+            "SEQ",
+            4
+          ]
+        ],
+        "operation": "delete",
+        "from_symbol": [
+          "STRING",
+          ":"
+        ],
+        "to_symbol": null,
+        "description": "",
+        "sequence_id": 0
+      }
+    ],
+    "elif_clause": [
+      {
+        "path": [
+          [
+            "SEQ",
+            0
+          ]
+        ],
+        "operation": "replace",
+        "from_symbol": [
+          "STRING",
+          "elif"
+        ],
+        "to_symbol": [
+          "STRING",
+          "<elif>"
+        ],
+        "description": "",
+        "sequence_id": 0
+      },
+      {
+        "path": [
+          [
+            "SEQ",
+            2
+          ]
+        ],
+        "operation": "delete",
+        "from_symbol": [
+          "STRING",
+          ":"
+        ],
+        "to_symbol": null,
+        "description": "",
+        "sequence_id": 0
+      }
+    ],
+    "else_clause": [
+      {
+        "path": [
+          [
+            "SEQ",
+            0
+          ]
+        ],
+        "operation": "replace",
+        "from_symbol": [
+          "STRING",
+          "else"
+        ],
+        "to_symbol": [
+          "STRING",
+          "<else_stmt>"
+        ],
+        "description": "",
+        "sequence_id": 0
+      },
+      {
+        "path": [
+          [
+            "SEQ",
+            1
+          ]
+        ],
+        "operation": "delete",
+        "from_symbol": [
+          "STRING",
+          ":"
+        ],
+        "to_symbol": null,
+        "description": "",
+        "sequence_id": 0
+      }
+    ],
+    "except_clause": [
+      {
+        "path": [
+          [
+            "SEQ",
+            2
+          ],
+          [
+            "CHOICE",
+            0
+          ],
+          [
+            "CHOICE",
+            0
+          ],
+          [
+            "SEQ",
+            1
+          ],
+          [
+            "CHOICE",
+            0
+          ],
+          [
+            "SEQ",
+            0
+          ]
+        ],
+        "operation": "replace",
+        "from_symbol": [
+          "STRING",
+          "as"
+        ],
+        "to_symbol": [
+          "STRING",
+          "<as>"
+        ],
+        "description": "",
+        "sequence_id": 0
+      },
+      {
+        "path": [
+          [
+            "SEQ",
+            0
+          ]
+        ],
+        "operation": "replace",
+        "from_symbol": [
+          "STRING",
+          "except"
+        ],
+        "to_symbol": [
+          "STRING",
+          "<except>"
+        ],
+        "description": "",
+        "sequence_id": 0
+      },
+      {
+        "path": [
+          [
+            "SEQ",
+            2
+          ],
+          [
+            "CHOICE",
+            0
+          ],
+          [
+            "CHOICE",
+            1
+          ],
+          [
+            "SEQ",
+            1
+          ],
+          [
+            "REPEAT",
+            0
+          ],
+          [
+            "SEQ",
+            0
+          ]
+        ],
+        "operation": "replace",
+        "from_symbol": [
+          "STRING",
+          ","
+        ],
+        "to_symbol": [
+          "STRING",
+          " "
+        ],
+        "description": "",
+        "sequence_id": 0
+      },
+      {
+        "path": [
+          [
+            "SEQ",
+            3
+          ]
+        ],
+        "operation": "delete",
+        "from_symbol": [
+          "STRING",
+          ":"
+        ],
+        "to_symbol": null,
+        "description": "",
+        "sequence_id": 0
+      }
+    ],
+    "finally_clause": [
+      {
+        "path": [
+          [
+            "SEQ",
+            1
+          ]
+        ],
+        "operation": "delete",
+        "from_symbol": [
+          "STRING",
+          ":"
+        ],
+        "to_symbol": null,
+        "description": "",
+        "sequence_id": 0
+      }
+    ],
+    "for_statement": [
+      {
+        "path": [
+          [
+            "SEQ",
+            3
+          ]
+        ],
+        "operation": "replace",
+        "from_symbol": [
+          "STRING",
+          "in"
+        ],
+        "to_symbol": [
+          "STRING",
+          "<in>"
+        ],
+        "description": "",
+        "sequence_id": 0
+      },
+      {
+        "path": [
+          [
+            "SEQ",
+            1
+          ]
+        ],
+        "operation": "replace",
+        "from_symbol": [
+          "STRING",
+          "for"
+        ],
+        "to_symbol": [
+          "STRING",
+          "<for_stmt>"
+        ],
+        "description": "",
+        "sequence_id": 0
+      },
+      {
+        "path": [
+          [
+            "SEQ",
+            0
+          ],
+          [
+            "CHOICE",
+            0
+          ]
+        ],
+        "operation": "replace",
+        "from_symbol": [
+          "STRING",
+          "async"
+        ],
+        "to_symbol": [
+          "STRING",
+          "<async>"
+        ],
+        "description": "",
+        "sequence_id": 0
+      },
+      {
+        "path": [
+          [
+            "SEQ",
+            5
+          ]
+        ],
+        "operation": "delete",
+        "from_symbol": [
+          "STRING",
+          ":"
+        ],
+        "to_symbol": null,
+        "description": "",
+        "sequence_id": 0
+      }
+    ],
+    "function_definition": [
+      {
+        "path": [
+          [
+            "SEQ",
+            1
+          ]
+        ],
+        "operation": "replace",
+        "from_symbol": [
+          "STRING",
+          "def"
+        ],
+        "to_symbol": [
+          "STRING",
+          "<def>"
+        ],
+        "description": "",
+        "sequence_id": 0
+      },
+      {
+        "path": [
+          [
+            "SEQ",
+            0
+          ],
+          [
+            "CHOICE",
+            0
+          ]
+        ],
+        "operation": "replace",
+        "from_symbol": [
+          "STRING",
+          "async"
+        ],
+        "to_symbol": [
+          "STRING",
+          "<async>"
+        ],
+        "description": "",
+        "sequence_id": 0
+      },
+      {
+        "path": [
+          [
+            "SEQ",
+            6
+          ]
+        ],
+        "operation": "delete",
+        "from_symbol": [
+          "STRING",
+          ":"
+        ],
+        "to_symbol": null,
+        "description": "",
+        "sequence_id": 0
+      }
+    ],
+    "future_import_statement": [
+      {
+        "path": [
+          [
+            "SEQ",
+            1
+          ]
+        ],
+        "operation": "delete",
+        "from_symbol": [
+          "STRING",
+          "__future__"
+        ],
+        "to_symbol": null,
+        "description": "",
+        "sequence_id": 0
+      },
+      {
+        "path": [
+          [
+            "SEQ",
+            2
+          ]
+        ],
+        "operation": "delete",
+        "from_symbol": [
+          "STRING",
+          "import"
+        ],
+        "to_symbol": null,
+        "description": "",
+        "sequence_id": 0
+      },
+      {
+        "path": [
+          [
+            "SEQ",
+            0
+          ]
+        ],
+        "operation": "replace",
+        "from_symbol": [
+          "STRING",
+          "from"
+        ],
+        "to_symbol": [
+          "STRING",
+          "<from_import__future__import>"
+        ],
+        "description": "",
+        "sequence_id": 0
+      }
+    ],
+    "if_statement": [
+      {
+        "path": [
+          [
+            "SEQ",
+            0
+          ]
+        ],
+        "operation": "replace",
+        "from_symbol": [
+          "STRING",
+          "if"
+        ],
+        "to_symbol": [
+          "STRING",
+          "<if_stmt>"
+        ],
+        "description": "",
+        "sequence_id": 0
+      },
+      {
+        "path": [
+          [
+            "SEQ",
+            2
+          ]
+        ],
+        "operation": "delete",
+        "from_symbol": [
+          "STRING",
+          ":"
+        ],
+        "to_symbol": null,
+        "description": "",
+        "sequence_id": 0
+      }
+    ],
+    "import_from_statement": [
+      {
+        "path": [
+          [
+            "SEQ",
+            2
+          ]
+        ],
+        "operation": "replace",
+        "from_symbol": [
+          "STRING",
+          "import"
+        ],
+        "to_symbol": [
+          "STRING",
+          " "
+        ],
+        "description": "",
+        "sequence_id": 0
+      },
+      {
+        "path": [
+          [
+            "SEQ",
+            0
+          ]
+        ],
+        "operation": "replace",
+        "from_symbol": [
+          "STRING",
+          "from"
+        ],
+        "to_symbol": [
+          "STRING",
+          "<from_import>"
+        ],
+        "description": "",
+        "sequence_id": 0
+      }
+    ],
+    "match_statement": [
+      {
+        "path": [
+          [
+            "SEQ",
+            0
+          ]
+        ],
+        "operation": "replace",
+        "from_symbol": [
+          "STRING",
+          "match"
+        ],
+        "to_symbol": [
+          "STRING",
+          "<match>"
+        ],
+        "description": "",
+        "sequence_id": 0
+      },
+      {
+        "path": [
+          [
+            "SEQ",
+            1
+          ],
+          [
+            "SEQ",
+            1
+          ],
+          [
+            "REPEAT",
+            0
+          ],
+          [
+            "SEQ",
+            0
+          ]
+        ],
+        "operation": "replace",
+        "from_symbol": [
+          "STRING",
+          ","
+        ],
+        "to_symbol": [
+          "STRING",
+          " "
+        ],
+        "description": "",
+        "sequence_id": 0
+      },
+      {
+        "path": [
+          [
+            "SEQ",
+            2
+          ],
+          [
+            "CHOICE",
+            0
+          ]
+        ],
+        "operation": "replace",
+        "from_symbol": [
+          "STRING",
+          ","
+        ],
+        "to_symbol": [
+          "STRING",
+          " "
+        ],
+        "description": "",
+        "sequence_id": 0
+      },
+      {
+        "path": [
+          [
+            "SEQ",
+            3
+          ]
+        ],
+        "operation": "delete",
+        "from_symbol": [
+          "STRING",
+          ":"
+        ],
+        "to_symbol": null,
+        "description": "",
+        "sequence_id": 0
+      }
+    ],
+    "parameters": [
+      {
+        "path": [
+          [
+            "SEQ",
+            0
+          ]
+        ],
+        "operation": "replace",
+        "from_symbol": [
+          "STRING",
+          "("
+        ],
+        "to_symbol": [
+          "STRING",
+          " "
+        ],
+        "description": "",
+        "sequence_id": 0
+      },
+      {
+        "path": [
+          [
+            "SEQ",
+            2
+          ]
+        ],
+        "operation": "delete",
+        "from_symbol": [
+          "STRING",
+          ")"
+        ],
+        "to_symbol": null,
+        "description": "",
+        "sequence_id": 0
+      }
+    ],
+    "try_statement": [
+      {
+        "path": [
+          [
+            "SEQ",
+            1
+          ]
+        ],
+        "operation": "delete",
+        "from_symbol": [
+          "STRING",
+          ":"
+        ],
+        "to_symbol": null,
+        "description": "",
+        "sequence_id": 0
+      }
+    ],
+    "while_statement": [
+      {
+        "path": [
+          [
+            "SEQ",
+            0
+          ]
+        ],
+        "operation": "replace",
+        "from_symbol": [
+          "STRING",
+          "while"
+        ],
+        "to_symbol": [
+          "STRING",
+          "<while>"
+        ],
+        "description": "",
+        "sequence_id": 0
+      },
+      {
+        "path": [
+          [
+            "SEQ",
+            2
+          ]
+        ],
+        "operation": "delete",
+        "from_symbol": [
+          "STRING",
+          ":"
+        ],
+        "to_symbol": null,
+        "description": "",
+        "sequence_id": 0
+      }
+    ],
+    "with_statement": [
+      {
+        "path": [
+          [
+            "SEQ",
+            1
+          ]
+        ],
+        "operation": "replace",
+        "from_symbol": [
+          "STRING",
+          "with"
+        ],
+        "to_symbol": [
+          "STRING",
+          "<with>"
+        ],
+        "description": "",
+        "sequence_id": 0
+      },
+      {
+        "path": [
+          [
+            "SEQ",
+            0
+          ],
+          [
+            "CHOICE",
+            0
+          ]
+        ],
+        "operation": "replace",
+        "from_symbol": [
+          "STRING",
+          "async"
+        ],
+        "to_symbol": [
+          "STRING",
+          "<async>"
+        ],
+        "description": "",
+        "sequence_id": 0
+      },
+      {
+        "path": [
+          [
+            "SEQ",
+            3
+          ]
+        ],
+        "operation": "delete",
+        "from_symbol": [
+          "STRING",
+          ":"
+        ],
+        "to_symbol": null,
+        "description": "",
+        "sequence_id": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "python1",
+      "camelcase": "Python1",
+      "title": "Python1",
+      "scope": "source.python1",
+      "file-types": [
+        "python1"
+      ],
+      "injection-regex": "^python1$",
+      "class-name": "TreeSitterPython1"
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "MIT",
+    "description": "Python1 grammar for tree-sitter",
+    "authors": [
+      {
+        "name": "zz"
+      }
+    ],
+    "links": {
+      "repository": "https://github.com/tree-sitter/tree-sitter-python1"
+    }
+  },
+  "bindings": {
+    "c": true,
+    "go": true,
+    "node": true,
+    "python": true,
+    "rust": true,
+    "swift": true,
+    "zig": false
+  }
+}

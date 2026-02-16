@@ -1,0 +1,4 @@
+[["RULE", "with_clause"], ["CHOICE", 1], ["SEQ", 0], ["STRING", "("]]
+[["RULE", "with_clause"], ["CHOICE", 1], ["SEQ", 3], ["STRING", ")"]]
+[["RULE", "parenthesized_list_splat"], ["PREC", 1], ["SEQ", 0], ["STRING", "("]]
+[["RULE", "parenthesized_list_splat"], ["PREC", 1], ["SEQ", 2], ["STRING", ")"]]
